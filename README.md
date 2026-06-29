@@ -2,6 +2,12 @@
 
 Projeto simples para usar uma guitarra feita com ESP32 no Clone Hero. O ESP32 le os botoes e envia comandos por UDP para este script Python, que aperta teclas no Windows.
 
+OBS: ESSE PROJETO SÓ FUNCIONA COM UM CONTROLE, UM TECLADO, PARA MULTIPLAYER, VARIOS INSTRUMENTOS É NECESSÁRIO INSTALAR UM EMULADOR DE CONTROLE CHAMADO VIGEMBUS E USAR ESSE REPO:
+
+https://github.com/almcarvalho/clone-hero-vigembus
+
+Fizemos nele e deu tudo certo!
+
 ## O que precisa
 
 - ESP32
