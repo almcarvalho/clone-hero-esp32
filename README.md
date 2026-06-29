@@ -15,6 +15,11 @@ Projeto simples para usar uma guitarra feita com ESP32 no Clone Hero. O ESP32 le
 
 ## Instalar dependencias do Python
 
+Use o vscode pra facilitar sua vida:
+
+<img width="1351" height="627" alt="image" src="https://github.com/user-attachments/assets/1b2e7fbb-a568-46c8-b581-7cf4876e6e0f" />
+
+
 No terminal, dentro desta pasta:
 
 ```bash
@@ -25,22 +30,16 @@ pip install pynput
 
 1. Abra o codigo do ESP32 na Arduino IDE.
 2. Instale a biblioteca `WiFiManager` pelo Library Manager.
-3. Confira a porta UDP:
-
-```cpp
-const int PORTA_UDP = 4210;
-```
-
-4. Para mais estabilidade, envie direto para o IP do PC. Exemplo:
+3. Para mais estabilidade, envie direto para o IP do PC. Exemplo:
 
 ```cpp
 IPAddress broadcastIP(10, 0, 0, 195);
 ```
 
-Use o IPv4 do seu PC, visto no `ipconfig`.
+Use `ipconfig` no terminal pra ver o ip de seu pc.
 
 5. Grave o codigo no ESP32.
-6. Se ele abrir o portal Wi-Fi, conecte no Wi-Fi `GUITARRA_CLONE_HERO` com a senha `12345678` e escolha sua rede.
+6. Após gravar o código no ESP32, abrirá um portal Wi-Fi, conecte no Wi-Fi `GUITARRA_CLONE_HERO` com a senha `12345678` e informe sua rede wi fi que ele vai usar, a mesma do pc, o pc pode tá ligado via cabo também, mas tem que ser no mesmo roteador.
 
 ## Rodar o receptor Python
 
